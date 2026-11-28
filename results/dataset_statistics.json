@@ -1,0 +1,19 @@
+{
+    "raw_records": 858488,
+    "invalid_records_removed": 0,
+    "self_loops_removed": 0,
+    "clean_interactions": 858488,
+    "nodes": 67180,
+    "unique_undirected_edges": 309667,
+    "positive_interactions": 776278,
+    "negative_interactions": 82210,
+    "positive_percentage": 90.4239,
+    "negative_percentage": 9.5761,
+    "density": 0.0001372307345882558,
+    "average_degree": 9.219023518904436,
+    "maximum_degree": 5547,
+    "connected_components": 712,
+    "largest_component_nodes": 65648,
+    "start_date": "2013-12-31 16:20:20",
+    "end_date": "2017-04-30 16:58:21"
+}
