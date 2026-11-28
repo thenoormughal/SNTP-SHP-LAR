@@ -1,0 +1,11 @@
+method,threshold,boundary_nodes,boundary_percentage,beneficial_nodes,maximum_gain
+External Degree,0.15,19834,29.523667758261386,0,0.0
+Signed Conflict,0.15,19618,29.202143495087824,0,0.0
+External Degree,0.25,16061,23.90741292051206,0,0.0
+Signed Conflict,0.25,15223,22.660017862459064,0,0.0
+External Degree,0.35,12328,18.350699612980055,0,0.0
+Signed Conflict,0.35,10752,16.004763322417386,0,0.0
+External Degree,0.45,10127,15.074426912771658,0,0.0
+Signed Conflict,0.45,7989,11.891932122655552,0,0.0
+External Degree,0.55,5008,7.454599583209289,0,0.0
+Signed Conflict,0.55,2459,3.6603155701101517,0,0.0
