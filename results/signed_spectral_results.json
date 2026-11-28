@@ -1,0 +1,15 @@
+{
+    "communities": 32,
+    "modularity": 0.31660095561293955,
+    "signed_modularity": 0.2916181389088125,
+    "signed_edge_agreement": 0.6099339769455135,
+    "signed_disagreement": 0.39006602305448645,
+    "mean_conductance": 0.5446201964544818,
+    "boundary_ambiguity": 0.205824269636227,
+    "boundary_nodes": 16459,
+    "boundary_percentage": 24.499851146174457,
+    "algorithm": "Signed Spectral Clustering",
+    "seed": 42,
+    "requested_clusters": 32,
+    "runtime_seconds": 19.119195899999795
+}
