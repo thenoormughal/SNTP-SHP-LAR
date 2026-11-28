@@ -1,0 +1,9 @@
+{
+    "boundary_nodes": 12419,
+    "core_nodes": 54761,
+    "boundary_edges": 104415,
+    "boundary_percentage": 18.48615659422447,
+    "moved_nodes": 1634,
+    "threshold": 0.35,
+    "loss_history": []
+}
