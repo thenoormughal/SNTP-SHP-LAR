@@ -1,0 +1,3 @@
+metric,comparison,n_pairs,mean_difference,median_difference,wilcoxon_statistic,p_value
+signed_modularity,attention minus no attention,5,1.0122577947302424e-06,1.2175023247351646e-06,3.0,0.3125
+runtime_seconds,attention minus no attention,5,32.409566580000686,29.182553999999072,0.0,0.0625
