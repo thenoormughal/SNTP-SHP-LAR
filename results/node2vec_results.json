@@ -1,0 +1,20 @@
+{
+    "communities": 32,
+    "modularity": 0.4867769003990855,
+    "signed_modularity": 0.4283302483777936,
+    "signed_edge_agreement": 0.5761210407134404,
+    "signed_disagreement": 0.4238789592865596,
+    "mean_conductance": 0.37246198130504093,
+    "boundary_ambiguity": 0.24084060136937746,
+    "boundary_nodes": 19763,
+    "boundary_percentage": 29.41798154212563,
+    "algorithm": "Node2Vec + MiniBatch K-Means",
+    "seed": 42,
+    "requested_clusters": 32,
+    "embedding_dimensions": 64,
+    "walk_length": 20,
+    "num_walks": 5,
+    "p": 1.0,
+    "q": 2.0,
+    "runtime_seconds": 2865.6305943999996
+}
