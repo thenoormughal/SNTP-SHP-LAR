@@ -1,0 +1,20 @@
+{
+    "communities": 32,
+    "modularity": 0.04712169787435522,
+    "signed_modularity": 0.048024967815497734,
+    "signed_edge_agreement": 0.3519210518958914,
+    "signed_disagreement": 0.6480789481041086,
+    "mean_conductance": 0.8656125149262338,
+    "boundary_ambiguity": 0.8299184301274879,
+    "boundary_nodes": 59202,
+    "boundary_percentage": 88.12444179815421,
+    "algorithm": "Full-Graph GAT",
+    "seed": 42,
+    "requested_clusters": 32,
+    "epochs": 20,
+    "embedding_dimensions": 32,
+    "runtime_seconds": 59.43003359999784,
+    "initial_loss": 3.1276352405548096,
+    "final_loss": 1.2651286125183105,
+    "device": "CPU"
+}
