@@ -1,0 +1,33 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large datasets
+data/*.tsv
+data/*.csv
+data/*.zip
+data/*.gz
+data/raw/
+data/processed/
+
+# Model checkpoints
+*.pt
+*.pth
+*.pkl
+
+# Sensitive information
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
