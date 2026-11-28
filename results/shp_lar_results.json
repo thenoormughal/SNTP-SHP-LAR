@@ -1,0 +1,27 @@
+{
+    "communities": 2364,
+    "modularity": 0.5313351153254925,
+    "signed_modularity": 0.47666451659365183,
+    "signed_edge_agreement": 0.6463060636840585,
+    "signed_disagreement": 0.3536939363159415,
+    "mean_conductance": 0.6650975435794977,
+    "boundary_ambiguity": 0.14277468962803794,
+    "boundary_nodes": 12328,
+    "boundary_percentage": 18.350699612980055,
+    "algorithm": "Proposed SHP-LAR",
+    "seed": 42,
+    "epochs": 30,
+    "runtime_seconds": 113.19718149999699,
+    "refinement_seconds": 20.693381499997486,
+    "initial_signed_modularity": 0.47666451659365183,
+    "absolute_improvement": 0.0,
+    "relative_improvement_percentage": 0.0,
+    "refinement_details": {
+        "boundary_nodes": 12328,
+        "core_nodes": 54852,
+        "boundary_edges": 105972,
+        "boundary_percentage": 18.350699612980055,
+        "moved_nodes": 0,
+        "threshold": 0.35
+    }
+}
