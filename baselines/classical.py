@@ -118,3 +118,21 @@ def run_infomap(graph, seed=42):
         next_label += 1
 
     return labels
+def run_fastgreedy(graph, seed=42):
+
+    import random
+
+    ig.set_random_number_generator(
+        random.Random(seed)
+    )
+
+    dendrogram = graph.community_fastgreedy(
+        weights="weight"
+    )
+
+    partition = dendrogram.as_clustering()
+
+    return np.asarray(
+        partition.membership,
+        dtype=int
+    )

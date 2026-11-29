@@ -1,0 +1,2 @@
+communities,modularity,signed_modularity,signed_edge_agreement,signed_disagreement,mean_conductance,boundary_ambiguity,boundary_nodes,boundary_percentage,algorithm,seed,runtime_seconds,peak_rss_mb,additional_peak_memory_mb
+941,0.5198929009992135,0.4615917959200732,0.6837777581049473,0.31622224189505266,0.06591570898426441,0.11548816127465905,10099,15.032747841619528,FastGreedy,42,256.2390618000063,240.51171875,18.47265625
