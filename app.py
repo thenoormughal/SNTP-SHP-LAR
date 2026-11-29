@@ -21,7 +21,7 @@ def load(path):
 def show_csv(name):
     df=load(R/name)
     if not df.empty:
-        st.dataframe(df,hide_index=True,use_container_width=True)
+        st.dataframe(df,hide_index=True,width='stretch')
         st.download_button('Download '+name,(R/name).read_bytes(),name,'text/csv',key=name)
     return df
 def charts(df, x, metrics, color=None):
@@ -30,12 +30,12 @@ def charts(df, x, metrics, color=None):
         if y in df:
             fig=px.bar(df,x=x,y=y,color=color if color in df else None,barmode='group',title=y.replace('_',' ').title())
             fig.update_layout(xaxis_title=None,margin=dict(t=55,b=30,l=20,r=20))
-            st.plotly_chart(fig,use_container_width=True)
+            st.plotly_chart(fig,width='stretch')
 def gallery(pattern):
     files=sorted(F.glob(pattern))
     for i in range(0,len(files),2):
         for col,p in zip(st.columns(2),files[i:i+2]):
-            col.image(str(p),caption=p.stem.replace('_',' ').title(),use_container_width=True)
+            col.image(str(p),caption=p.stem.replace('_',' ').title(),width='stretch')
     if not files: st.info('No matching figures found.')
 pages=['Overview','Dataset Analytics','Algorithm Comparison','Proposed SHP-LAR','Accuracy Evaluation','Sensitivity Analysis','Statistical Validation','Network Visualization','Community Explorer','Research Gallery','Export Results']
 st.sidebar.title('SHP-LAR / Research Lab')
@@ -53,7 +53,7 @@ if page=='Overview':
     st.info('Reddit data → Signed graph → Coarse Signed Leiden → Boundary detection → Local refinement → Evaluation')
     st.markdown('The multi-seed experiments indicate near-converged modularity with lower runtime. Attention has not demonstrated a statistically significant modularity advantage.')
     df=load(R/'multiseed_summary.csv')
-    if not df.empty: st.dataframe(df,use_container_width=True,hide_index=True)
+    if not df.empty: st.dataframe(df,width='stretch',hide_index=True)
 elif page=='Dataset Analytics':
     show_csv('dataset_statistics.csv'); show_csv('monthly_interactions.csv')
     for name in ['degree_distribution.png','sentiment_distribution.png','temporal_interactions.png']:
@@ -74,7 +74,7 @@ elif page=='Sensitivity Analysis':
     df=show_csv('sensitivity_results.csv')
     if {'threshold','algorithm'}.issubset(df.columns):
         for y in ['signed_modularity','runtime_seconds','moved_nodes','absolute_improvement']:
-            if y in df: st.plotly_chart(px.line(df.sort_values('threshold'),x='threshold',y=y,color='algorithm',markers=True),use_container_width=True)
+            if y in df: st.plotly_chart(px.line(df.sort_values('threshold'),x='threshold',y=y,color='algorithm',markers=True),width='stretch')
     gallery('sensitivity_dashboard.png')
 elif page=='Statistical Validation':
     df=show_csv('multiseed_summary.csv'); charts(df,'algorithm',['signed_modularity_mean','runtime_seconds_mean','reference_retained_pct_mean']); show_csv('multiseed_statistical_tests.csv'); gallery('multiseed*.png')
@@ -92,12 +92,12 @@ elif page=='Community Explorer':
         df=load(p); nodes=load(ROOT/'data/processed/nodes.csv')
         if {'node_id','community'}.issubset(df.columns):
             if {'node_id','subreddit'}.issubset(nodes.columns): df=df.merge(nodes[['node_id','subreddit']],on='node_id',how='left')
-            counts=df.community.value_counts(); st.metric('Communities',len(counts)); st.plotly_chart(px.bar(counts.head(20).rename_axis('community').reset_index(name='nodes'),x='community',y='nodes',title='20 largest communities'),use_container_width=True)
+            counts=df.community.value_counts(); st.metric('Communities',len(counts)); st.plotly_chart(px.bar(counts.head(20).rename_axis('community').reset_index(name='nodes'),x='community',y='nodes',title='20 largest communities'),width='stretch')
             query=st.text_input('Search subreddit or node ID')
             if query: df=df[df.node_id.astype(str).str.contains(query,regex=False) | df.get('subreddit',df.node_id).astype(str).str.contains(query,case=False,regex=False)]
             options=['All']+counts.index.tolist(); choice=st.selectbox('Community',options)
             if choice!='All': df=df[df.community==choice]
-            st.caption(f'{len(df):,} matching nodes (first 1,000 displayed)'); st.dataframe(df.head(1000),hide_index=True,use_container_width=True)
+            st.caption(f'{len(df):,} matching nodes (first 1,000 displayed)'); st.dataframe(df.head(1000),hide_index=True,width='stretch')
             st.download_button('Export matching nodes',df.to_csv(index=False),'community_selection.csv','text/csv')
 elif page=='Research Gallery': gallery('*.png')
 else:

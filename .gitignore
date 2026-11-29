@@ -31,3 +31,4 @@ data/processed/
 # System files
 .DS_Store
 Thumbs.db
+app_v1_backup.py
