@@ -1,0 +1,12 @@
+digraph G { graph [rankdir=TB,bgcolor="white",pad=0.25,nodesep=0.25,ranksep=0.3,label="Advanced SHP-LAR",labelloc=t,fontsize=22,fontname="DejaVu Sans Bold",fontcolor="#14283f"]; node [shape=box,style="rounded,filled",fillcolor="#eef4f8",color="#54758b",fontcolor="#14283f",fontname="DejaVu Sans",fontsize=12,margin="0.25,0.15"]; edge [color="#54758b",arrowsize=0.7];
+n0 [label="Initial partition and signed modularity",fillcolor="#d5e9e6"];
+n1 [label="Aggregate inter-community signed weights",fillcolor="#eef4f8"];
+n2 [label="Rank positive-gain merge candidates",fillcolor="#eef4f8"];
+n3 [label="Select disjoint pairs; evaluate trial partition",fillcolor="#eef4f8"];
+n4 [label="Accept only modularity improvement > 1e-10",fillcolor="#eef4f8"];
+n5 [label="Repeat up to 10 rounds; stop on rejection or no pairs",fillcolor="#eef4f8"];
+n6 [label="Run localized SHP-LAR on merged partition",fillcolor="#eef4f8"];
+n7 [label="Accept refinement if modularity does not decrease",fillcolor="#eef4f8"];
+n8 [label="Restore initial partition if final modularity is lower",fillcolor="#d5e9e6"];
+n0 -> n1 -> n2 -> n3 -> n4 -> n5 -> n6 -> n7 -> n8;
+}
